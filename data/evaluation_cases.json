@@ -1,0 +1,224 @@
+[
+  {
+    "audio_id": "english_clip_0",
+    "raw_asr": "Good. So tango on the slow side, definitely, yeah? So we go like this. Form due to the front, once. Form you to the front once, form you second once, Then when you go back, you go step, step back and brush, open second. You do three Rond de Champs, and two Rond de Champs.",
+    "ground_truth": "Good. So time go on the slow side, definitely, yeah? So we go like this. fondu to the front, once. Fondu to the front once, fondu second once, Then when you go back, you go step, step back and brush, open second. You do three Rond de Jambe, and two.",
+    "domain_terms": [
+      "fondu",
+      "rond de jambe"
+    ],
+    "expected_corrected": "Good. So time go on the slow side, definitely, yeah? So we go like this. fondu to the front, once. Fondu to the front once, fondu second once, Then when you go back, you go step, step back and brush, open second. You do three Rond de Jambe, and two."
+  },
+  {
+    "audio_id": "english_clip_1",
+    "raw_asr": "Yeah, really, like you want to take all that on the earth with you...",
+    "ground_truth": "Yeah, really, like you want to take all that en dehors with you...",
+    "domain_terms": [
+      "en dehors"
+    ],
+    "expected_corrected": "Yeah, really, like you want to take all that en dehors with you..."
+  },
+  {
+    "audio_id": "english_clip_2",
+    "raw_asr": "So we go just two with a brush front, and three in second. Two to the back, and three in second. En croix are doubles, three and four. And that's more and you can go up of course, so on like a living, yeah.",
+    "ground_truth": "So frappé, we go just two with a brush front, and three in second. Two to the back, and three in second. En croix are doubles, three and four. And petité battement, and you can go up of course, on relevé, yeah.",
+    "domain_terms": [
+      "frappé",
+      "en croix",
+      "petit battement",
+      "relevé"
+    ],
+    "expected_corrected": "So frappé, we go just two with a brush front, and three in second. Two to the back, and three in second. En croix are doubles, three and four. And petité battement, and you can go up of course, on relevé, yeah."
+  },
+  {
+    "audio_id": "english_clip_3",
+    "raw_asr": "So, adagio. We start with developpe, with plie to the front, open second, stretching, come to the knee and then you go attitude flat or relieved as you wish stretch out and finish you reverse it back, plié back, open second, come to the knee, attitude front, again away from the bar quarter, front, again, away from the bark, water, stretch and close, and then second, in écarte, two and close. And then second in écarté 2 and 3 and 4 plie and bend towards the bar, turn around and then bend towards the bar, turn around and then bend towards the bar, turn around, lift arabesque, and penche slowly down just a stretch. Come up.",
+    "ground_truth": "So, adagio. We start with developpe, with plie to the front, open second, stretching, come to the knee and then you go attitude flat or relevé as you wish stretch out and finish you reverse it, back, plié back, open second, come to the knee, attitude front, again away from the barre, quarter, stretch and close, and then second, in écarté, 2 and 3 and 4, plié and bend towards the barre, turn around, lift arabesque, and penché slowly down just a stretch. Come up.",
+    "domain_terms": [
+      "adagio",
+      "développé",
+      "plié",
+      "attitude",
+      "relevé",
+      "barre",
+      "écarté",
+      "arabesque",
+      "penché"
+    ],
+    "expected_corrected": "So, adagio. We start with developpe, with plie to the front, open second, stretching, come to the knee and then you go attitude flat or relevé as you wish stretch out and finish you reverse it, back, plié back, open second, come to the knee, attitude front, again away from the barre, quarter, stretch and close, and then second, in écarté, 2 and 3 and 4, plié and bend towards the barre, turn around, lift arabesque, and penché slowly down just a stretch. Come up."
+  },
+  {
+    "audio_id": "english_clip_4",
+    "raw_asr": "Settle in fifth and you go left. Front plie, second passe, quarter towards the bar barre attitude, allongé. You reverse exactly the same, back second passe, attitude. Allongez. Stay where you are in your posture. Second, passé. Attitude, allongé. Stay where you are in écartarte, point foot down bend towards the bar turn and then you go armbiscus. Ready? And........ you you you",
+    "ground_truth": "Settle in fifth and you go left. Front plié, second passé, quarter towards the barre attitudé, allongé. You reverse exactly the same, back second passé, attitudé. Allongé. Stay where you are in écartarte, point foot down, bend towards the barre, turn and then you go arabesque. Ready? And...",
+    "domain_terms": [
+      "plié",
+      "passé",
+      "barre",
+      "attitude",
+      "allongé",
+      "écarté",
+      "arabesque"
+    ],
+    "expected_corrected": "Settle in fifth and you go left. Front plié, second passé, quarter towards the barre attitudé, allongé. You reverse exactly the same, back second passé, attitudé. Allongé. Stay where you are in écartarte, point foot down, bend towards the barre, turn and then you go arabesque. Ready? And..."
+  },
+  {
+    "audio_id": "english_clip_5",
+    "raw_asr": "Alright so starting with a little Adagio, from 5th position and we go starting front and through. You just do aali coming under then pliilii and Pada Basque on the floor, so you finish actually in this position. So you finish actually in this position, close fifth. And your left leg opens developé et carté. Careful, Lucas, still there, yeah. And then going to do this. I'm going to show you how to do this. I'm going to show you how to do this. So I'm going to do this. So I'm going to do this. So I'm going to show you how to do that. I and make sure you leave something to the audience there.",
+    "ground_truth": "Alright so starting with a little Adagio, from 5th position and we go starting front and through. You just do temps lié coming under then plié and pas de basque on the floor, so you finish actually in this position, close fifth. And your left leg opens developeé ecarté. Careful, Lucas, still there, yeah, and then you promenade, promenade, promenade, plié, and make sure you leave something to the audience there.",
+    "domain_terms": [
+      "adagio",
+      "temps lié",
+      "plié",
+      "pas de basque",
+      "développé",
+      "écarté",
+      "promenade"
+    ],
+    "expected_corrected": "Alright so starting with a little Adagio, from 5th position and we go starting front and through. You just do temps lié coming under then plié and pas de basque on the floor, so you finish actually in this position, close fifth. And your left leg opens developeé ecarté. Careful, Lucas, still there, yeah, and then you promenade, promenade, promenade, plié, and make sure you leave something to the audience there."
+  },
+  {
+    "audio_id": "english_clip_6",
+    "raw_asr": "One tallied, one pas de basque on the floor, finishing, and fifth, développer et carter. Promenade in that position, דלופה וכרטה פרומנב in that position towards the end, you change sideways, pose to first arabesque, and you point out first arabesque...... You You Sideways Pose to first arabesque and you point out first arabesque. It's one and a quarter there afterwards. Yeah",
+    "ground_truth": "One temps lié, one pas de basque on the floor, finishing, and go fifth, développeé ecarté. Promenade in that position, towards the end, you change sideways, pose to first arabesque, and you promenade first arabesque. It's one and a quarter there afterwards. Yeah",
+    "domain_terms": [
+      "temps lié",
+      "pas de basque",
+      "développé",
+      "écarté",
+      "promenade",
+      "arabesque"
+    ],
+    "expected_corrected": "One temps lié, one pas de basque on the floor, finishing, and go fifth, développeé ecarté. Promenade in that position, towards the end, you change sideways, pose to first arabesque, and you promenade first arabesque. It's one and a quarter there afterwards. Yeah"
+  },
+  {
+    "audio_id": "english_clip_7",
+    "raw_asr": "So a still pureth just going from the back, and we go like this into Michael, yeah, so we go like this into Michael yeah, so we go like this. Please slide into arabesque, but you have sharp. This arm and two pas de bourrée, fourth position, pirouette and finish. Détournée, tombé, contre-temps, pas de bourrée and pirouette again, yeah? So one and two. Just pirwork. And stay. Now.",
+    "ground_truth": "So eh still pirouette just going from the back, and we go like this, in two, Michael, yeah, so we go like this, Plié slide into arabesque, but you have sharp. This arm and two pas de bourrée, fourth position, pirouette and finish. Détournée, tombé, contretemps, pas de bourrée and pirouette again, yeah? So one and two. Pas de boureé, Just pas de boureé, pirouette. And stay. Now.",
+    "domain_terms": [
+      "pirouette",
+      "plié",
+      "arabesque",
+      "pas de bourrée",
+      "détourné",
+      "tombé",
+      "contretemps"
+    ],
+    "expected_corrected": "So eh still pirouette just going from the back, and we go like this, in two, Michael, yeah, so we go like this, Plié slide into arabesque, but you have sharp. This arm and two pas de bourrée, fourth position, pirouette and finish. Détournée, tombé, contretemps, pas de bourrée and pirouette again, yeah? So one and two. Pas de boureé, Just pas de boureé, pirouette. And stay. Now."
+  },
+  {
+    "audio_id": "english_clip_8",
+    "raw_asr": "In three, please, we go plié, relevé, developé, écarté, and tombé, balancé, am I right? and don't be balance a my right tada tada yes i think i Yes, I think I am. So tenu, plie, prepare, fourth position. Turn secondié plié soutenu and stay in chaînes. So, I repeat.",
+    "ground_truth": "In three, please, we go plié, relevé, developé, écarté, and tombé, balancé, am I right? tada tada yes I think I am. Soutenu, plié, prepare, fourth position. Turn secondé plié, plié soutenu and stay and chaînes. So, I repeat.",
+    "domain_terms": [
+      "plié",
+      "relevé",
+      "développé",
+      "écarté",
+      "tombé",
+      "balancé",
+      "soutenu",
+      "chaînés"
+    ],
+    "expected_corrected": "In three, please, we go plié, relevé, developé, écarté, and tombé, balancé, am I right? tada tada yes I think I am. Soutenu, plié, prepare, fourth position. Turn secondé plié, plié soutenu and stay and chaînes. So, I repeat."
+  },
+  {
+    "audio_id": "english_clip_9",
+    "raw_asr": "almost like we did yesterday, a little bit different. So, we go one tendu, one grand battement, to the back grand battement, up tombe pas de One, two, three, four and de boulet. Yeah.",
+    "ground_truth": "almost like we did yesterday, a little bit different. So, we go one tendu, one grand battement, to the back grand battement, up tombé pas de bourreé. One, two, three, four and déboulés. Yeah.",
+    "domain_terms": [
+      "tendu",
+      "grand battement",
+      "tombé",
+      "pas de bourrée",
+      "déboulés"
+    ],
+    "expected_corrected": "almost like we did yesterday, a little bit different. So, we go one tendu, one grand battement, to the back grand battement, up tombé pas de bourreé. One, two, three, four and déboulés. Yeah."
+  },
+  {
+    "audio_id": "english_clip_10",
+    "raw_asr": "All right, échappés and they come with assemblées so that's very useful. We go échappés, close fifth, échappés, close fifth. Assemble, so that's very useful. We go échapper, close fifth. Échapper, close fifth. Échapper, pointe, and travel front. And travel from glissade assembly subressor subressor to",
+    "ground_truth": "All right, échappés and they come with assemblées so that's very useful. We go échappés, close fifth, échappés, close fifth, échappés, quatrième, and travel front. Glissade assemblé soubresaut soubresaut",
+    "domain_terms": [
+      "échappé",
+      "assemblé",
+      "quatrième",
+      "glissade",
+      "soubresaut"
+    ],
+    "expected_corrected": "All right, échappés and they come with assemblées so that's very useful. We go échappés, close fifth, échappés, close fifth, échappés, quatrième, and travel front. Glissade assemblé soubresaut soubresaut"
+  },
+  {
+    "audio_id": "english_clip_11",
+    "raw_asr": "We go like this with a little bit glissade jeté, I would rather batu, glissade jeté, glissade jeté, glissade, jeté, coupé step, jeté poisson and you go couper rond de jam de jambe, so coupé from the front. Going back again, and you go so the shot and brise, and brise, and brise.",
+    "ground_truth": "We go like this with a little beat, glissade jeté, I would rather battu, glissade jeté, glissade jeté, coupé step, jeté poisson and you go coupé, rond de jambe, saute coupé from the front. Going back again, and you go so saut de chat and brisé, and brisé, and brisé.",
+    "domain_terms": [
+      "glissade",
+      "jeté",
+      "battu",
+      "coupé",
+      "jeté poisson",
+      "rond de jambe",
+      "saut de chat",
+      "brisé"
+    ],
+    "expected_corrected": "We go like this with a little beat, glissade jeté, I would rather battu, glissade jeté, glissade jeté, coupé step, jeté poisson and you go coupé, rond de jambe, saute coupé from the front. Going back again, and you go so saut de chat and brisé, and brisé, and brisé."
+  },
+  {
+    "audio_id": "english_clip_12",
+    "raw_asr": "In three I think Michael. Yeah, so we go si son come be sliding to the side and you close sliding in. You should not lift the leg to assemble, it's all on the floor and sayings are the side, si son fermemer, c'est sous, entreâssis, and then it's left side.",
+    "ground_truth": "In three I think Michael. Yeah, so we go sissonne tombé sliding to the side and you close sliding in. You should not lift the leg to assemblé, it's all on the floor and same other side, sissonne fermé, sissonne fermé, sous-sus, entrechat six, and we go left side.",
+    "domain_terms": [
+      "sissonne tombé",
+      "assemblé",
+      "sissonne fermé",
+      "sous-sus",
+      "entrechat six"
+    ],
+    "expected_corrected": "In three I think Michael. Yeah, so we go sissonne tombé sliding to the side and you close sliding in. You should not lift the leg to assemblé, it's all on the floor and same other side, sissonne fermé, sissonne fermé, sous-sus, entrechat six, and we go left side."
+  },
+  {
+    "audio_id": "english_clip_13",
+    "raw_asr": "one more? okay, so we prepared da da da. just take arms offering, but really generous. And then glissade, soda biche, so you finish arabesque, balancé, travel back, you get room. Step, step, entrelacer, open. Step, step, cabriolet. you you step, step, entrelacée, open, step, step, cabriole, to the side, that way the way, tombe, tombe par, pas de bourrée, glissade, grand jeté, main, pour en l'air.",
+    "ground_truth": "one more? okay, so we prepared da da da. Pas couru, grand jeté, just take arms offering, but really generous. And then glissade, saut de biche, so you finish arabesque, balancé, balancé, travelling back, so you get room. Step, step, entrelacé, open, step, step, cabriole, to the side, that way, tombé, ans tombé, pas de bourrée, glissade, grand jeté, main, tour en l'air.",
+    "domain_terms": [
+      "pas couru",
+      "grand jeté",
+      "glissade",
+      "saut de biche",
+      "arabesque",
+      "balancé",
+      "entrelacé",
+      "cabriole",
+      "tombé",
+      "pas de bourrée",
+      "tour en l'air"
+    ],
+    "expected_corrected": "one more? okay, so we prepared da da da. Pas couru, grand jeté, just take arms offering, but really generous. And then glissade, saut de biche, so you finish arabesque, balancé, balancé, travelling back, so you get room. Step, step, entrelacé, open, step, step, cabriole, to the side, that way, tombé, ans tombé, pas de bourrée, glissade, grand jeté, main, tour en l'air."
+  },
+  {
+    "audio_id": "english_clip_14",
+    "raw_asr": "So we found you to efface plie position, and you come up. The leg is behind the knee. You repeat it and two and plie and this time other arm. Fifth position, développer, écarté, pas débourré, fourth position, and pirouette en dedans, five, six, seven, eight. Five, six, seven, eight.",
+    "ground_truth": "So we fontu to effacé, plié position, and you come up. The leg is behind the knee. You repeat it and two and plié and this time other arm. Fifth position, développé, écarté, pas de bourrée, fourth position, and pirouette en dedans, five, six, seven, eight.",
+    "domain_terms": [
+      "fondu",
+      "effacé",
+      "plié",
+      "développé",
+      "écarté",
+      "pas de bourrée",
+      "pirouette en dedans"
+    ],
+    "expected_corrected": "So we fontu to effacé, plié position, and you come up. The leg is behind the knee. You repeat it and two and plié and this time other arm. Fifth position, développé, écarté, pas de bourrée, fourth position, and pirouette en dedans, five, six, seven, eight."
+  },
+  {
+    "audio_id": "english_clip_15",
+    "raw_asr": "The format of class remains roughly the same throughout plies, followed by tontu's. The content of each exercise would be different with every teacher. the same throughout, you know, plies are followed by tendus, but the content of each exercise will be different with every teacher every day and so the teacher and the pianist are working closely together because he's never seen my exercise before so it's it's yeah I mean just brilliant. He is brilliant",
+    "ground_truth": "I mean the format of class remains you know roughly the same throughout plies, followed by tontu, but the content of each exercise would be different with every teacher every day and so the teacher and the pianist are working closely together because he's never seen the exercise before so it's it's yeah I mean just brilliant. He is brilliant",
+    "domain_terms": [
+      "plié",
+      "tendu"
+    ],
+    "expected_corrected": "I mean the format of class remains you know roughly the same throughout plies, followed by tontu, but the content of each exercise would be different with every teacher every day and so the teacher and the pianist are working closely together because he's never seen the exercise before so it's it's yeah I mean just brilliant. He is brilliant"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "audio_id": "phonetic_basic",
+    "description": "Phonetic substitution of French ballet terms in clean English context.",
+    "raw_asr": "Form due to the front, once. Form you to the front once, form you second once. You do three Rond de Champs, and two Rond de Champs.",
+    "ground_truth": "Fondu to the front, once. Fondu to the front once, fondu second once. You do three Rond de Jambe, and two Rond de Jambe.",
+    "domain_terms": ["fondu", "rond de jambe"],
+    "expects": {
+      "must_contain_canonical": ["fondu", "rond de jambe"],
+      "wer_must_improve": true
+    }
+  },
+  {
+    "audio_id": "english_collision_gated",
+    "description": "Ambiguous English phrase must only correct when ballet context is present.",
+    "raw_asr": "Yeah, really, like you want to take all that on the earth with you, then plié and tendu.",
+    "ground_truth": "Yeah, really, like you want to take all that en dehors with you, then plié and tendu.",
+    "domain_terms": ["en dehors", "plié", "tendu"],
+    "expects": {
+      "must_contain_canonical": ["en dehors"],
+      "wer_must_improve": true
+    }
+  },
+  {
+    "audio_id": "english_collision_no_context",
+    "description": "Same ambiguous phrase but in a non-ballet context must NOT be rewritten.",
+    "raw_asr": "I had a great meal and saw the dancers walking on the earth afterwards.",
+    "ground_truth": "I had a great meal and saw the dancers walking on the earth afterwards.",
+    "domain_terms": [],
+    "expects": {
+      "must_not_contain_canonical": ["en dehors"],
+      "wer_must_improve": false
+    }
+  },
+  {
+    "audio_id": "whisper_repetition_loop",
+    "description": "Cleanup must collapse a Whisper-style hallucination loop before matching.",
+    "raw_asr": "Step, step, plie. I'm going to show you how to do this. I'm going to show you how to do this. I'm going to show you how to do this. I'm going to show you how to do this. So I'm going to do this. So I'm going to do this. So we close in fifth.",
+    "ground_truth": "Step, step, plié. So we close in fifth.",
+    "domain_terms": ["plié"],
+    "expects": {
+      "notes_must_mention": ["duplicate sentence"],
+      "wer_must_improve": true
+    }
+  },
+  {
+    "audio_id": "non_latin_junk",
+    "description": "Non-Latin script tokens (Hebrew here) must be dropped before matching.",
+    "raw_asr": "Promenade in that position, דלופה וכרטה פרומנב, towards the end, and you change to first arabesque.",
+    "ground_truth": "Promenade in that position, towards the end, and you change to first arabesque.",
+    "domain_terms": ["promenade", "arabesque"],
+    "expects": {
+      "notes_must_mention": ["non-Latin"],
+      "wer_must_improve": true
+    }
+  },
+  {
+    "audio_id": "consecutive_corruptions",
+    "description": "Several adjacent corrupted French terms; overlap resolution must fire correctly.",
+    "raw_asr": "We go one tendu, one grand battement, up tombe pas de One, two, three, four and de boulet.",
+    "ground_truth": "We go one tendu, one grand battement, up tombé pas de bourrée. One, two, three, four and déboulés.",
+    "domain_terms": ["tendu", "grand battement", "tombé", "pas de bourrée", "déboulés"],
+    "expects": {
+      "must_contain_canonical": ["tendu", "grand battement", "tombé", "déboulés"],
+      "wer_must_improve": true
+    }
+  }
+]

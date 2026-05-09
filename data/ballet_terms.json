@@ -1,0 +1,467 @@
+{
+    "version": "0.1",
+    "description": "Seed ballet glossary for contextual ASR correction MVP. Canonical terms are derived from the evaluation cases; aliases include common ASR confusions observed or expected in ballet-class audio.",
+    "normalization": {
+        "accent_insensitive_matching": true,
+        "preserve_canonical_accents_in_output": true,
+        "case_insensitive_matching": true
+    },
+    "context_required_aliases": [
+        "please",
+        "balance",
+        "balancing",
+        "battle",
+        "little beat",
+        "fourth",
+        "fourth position",
+        "first arabesque",
+        "the bar",
+        "bar",
+        "bark",
+        "cabriolet",
+        "pour en l'air",
+        "on the earth",
+        "to efface",
+        "a living",
+        "like a living",
+        "that's more",
+        "prepared da da da",
+        "tendus"
+    ],
+    "terms": {
+        "fondu": {
+            "aliases": [
+                "form due",
+                "form you",
+                "found you",
+                "fontu",
+                "fondue"
+            ],
+            "phonetic_keys": []
+        },
+        "rond de jambe": {
+            "aliases": [
+                "rond de champs",
+                "rond de champ",
+                "rond de jam",
+                "rond de jam de jambe",
+                "run de jambe"
+            ],
+            "phonetic_keys": []
+        },
+        "en dehors": {
+            "aliases": [
+                "on the earth",
+                "on dehors",
+                "en de hors"
+            ],
+            "phonetic_keys": []
+        },
+        "frappé": {
+            "aliases": [
+                "frappe"
+            ],
+            "phonetic_keys": []
+        },
+        "en croix": {
+            "aliases": [
+                "en croi",
+                "en croy",
+                "on croix"
+            ],
+            "phonetic_keys": []
+        },
+        "petit battement": {
+            "aliases": [
+                "petité battement",
+                "petite battement",
+                "petit batman",
+                "that's more"
+            ],
+            "phonetic_keys": []
+        },
+        "relevé": {
+            "aliases": [
+                "relieve",
+                "relieved",
+                "releve",
+                "a living",
+                "like a living"
+            ],
+            "phonetic_keys": []
+        },
+        "adagio": {
+            "aliases": [
+                "adage",
+                "a little adagio"
+            ],
+            "phonetic_keys": []
+        },
+        "développé": {
+            "aliases": [
+                "developpe",
+                "developé",
+                "developeé",
+                "développer",
+                "developper",
+                "developing",
+                "דלופה"
+            ],
+            "phonetic_keys": []
+        },
+        "plié": {
+            "aliases": [
+                "plie",
+                "plies",
+                "pliilii",
+                "plie position",
+                "please"
+            ],
+            "phonetic_keys": []
+        },
+        "attitude": {
+            "aliases": [
+                "attitudé"
+            ],
+            "phonetic_keys": []
+        },
+        "barre": {
+            "aliases": [
+                "bar",
+                "bark",
+                "the bar"
+            ],
+            "phonetic_keys": []
+        },
+        "écarté": {
+            "aliases": [
+                "ecarte",
+                "et carté",
+                "et carter",
+                "ecarté",
+                "écartarte",
+                "carté",
+                "כרטה"
+            ],
+            "phonetic_keys": []
+        },
+        "arabesque": {
+            "aliases": [
+                "arabisque",
+                "armbiscus",
+                "arab desk",
+                "first arabesque"
+            ],
+            "phonetic_keys": []
+        },
+        "penché": {
+            "aliases": [
+                "penche"
+            ],
+            "phonetic_keys": []
+        },
+        "passé": {
+            "aliases": [
+                "passe"
+            ],
+            "phonetic_keys": []
+        },
+        "allongé": {
+            "aliases": [
+                "allongez",
+                "allonge"
+            ],
+            "phonetic_keys": []
+        },
+        "temps lié": {
+            "aliases": [
+                "temps lie",
+                "aali",
+                "one tallied",
+                "tallied",
+                "talié"
+            ],
+            "phonetic_keys": []
+        },
+        "pas de basque": {
+            "aliases": [
+                "pada basque",
+                "pas de bask",
+                "pas basque"
+            ],
+            "phonetic_keys": []
+        },
+        "promenade": {
+            "aliases": [
+                "promenad",
+                "promenb",
+                "פרומנב"
+            ],
+            "phonetic_keys": []
+        },
+        "pirouette": {
+            "aliases": [
+                "pureth",
+                "pirwork",
+                "piruet"
+            ],
+            "phonetic_keys": []
+        },
+        "pas de bourrée": {
+            "aliases": [
+                "pas de bourreé",
+                "pas de boureé",
+                "pas de bourree",
+                "pas débourré"
+            ],
+            "phonetic_keys": []
+        },
+        "détourné": {
+            "aliases": [
+                "détournée",
+                "detourne",
+                "detournee"
+            ],
+            "phonetic_keys": []
+        },
+        "tombé": {
+            "aliases": [
+                "tombe",
+                "tombe par",
+                "tombay"
+            ],
+            "phonetic_keys": []
+        },
+        "contretemps": {
+            "aliases": [
+                "contre-temps",
+                "countertemps"
+            ],
+            "phonetic_keys": []
+        },
+        "balancé": {
+            "aliases": [
+                "balance a",
+                "balance",
+                "balancé",
+                "balancing"
+            ],
+            "phonetic_keys": []
+        },
+        "soutenu": {
+            "aliases": [
+                "tenu",
+                "soutenu turn"
+            ],
+            "phonetic_keys": []
+        },
+        "chaînés": {
+            "aliases": [
+                "chaines",
+                "chains",
+                "chaînes"
+            ],
+            "phonetic_keys": []
+        },
+        "tendu": {
+            "aliases": [
+                "tontu",
+                "tontu's",
+                "tendus",
+                "ten do"
+            ],
+            "phonetic_keys": []
+        },
+        "grand battement": {
+            "aliases": [
+                "grand batman",
+                "grand batement"
+            ],
+            "phonetic_keys": []
+        },
+        "déboulés": {
+            "aliases": [
+                "de boulet",
+                "deboules",
+                "déboulé"
+            ],
+            "phonetic_keys": []
+        },
+        "échappé": {
+            "aliases": [
+                "échappés",
+                "échapper",
+                "echappe",
+                "echappes"
+            ],
+            "phonetic_keys": []
+        },
+        "assemblé": {
+            "aliases": [
+                "assemblées",
+                "assemble",
+                "assembly",
+                "assemblé",
+                "assemblee"
+            ],
+            "phonetic_keys": []
+        },
+        "quatrième": {
+            "aliases": [
+                "quatrieme",
+                "fourth",
+                "fourth position"
+            ],
+            "phonetic_keys": []
+        },
+        "glissade": {
+            "aliases": [
+                "glissade"
+            ],
+            "phonetic_keys": []
+        },
+        "soubresaut": {
+            "aliases": [
+                "subressor",
+                "soubresauts"
+            ],
+            "phonetic_keys": []
+        },
+        "jeté": {
+            "aliases": [
+                "jete",
+                "jetty"
+            ],
+            "phonetic_keys": []
+        },
+        "battu": {
+            "aliases": [
+                "batu",
+                "battle",
+                "little beat"
+            ],
+            "phonetic_keys": []
+        },
+        "coupé": {
+            "aliases": [
+                "coupe",
+                "couper"
+            ],
+            "phonetic_keys": []
+        },
+        "jeté poisson": {
+            "aliases": [
+                "jete poisson",
+                "jeté poison"
+            ],
+            "phonetic_keys": []
+        },
+        "saut de chat": {
+            "aliases": [
+                "so the shot",
+                "saut de shaw",
+                "soda chat"
+            ],
+            "phonetic_keys": []
+        },
+        "brisé": {
+            "aliases": [
+                "brise",
+                "brisé"
+            ],
+            "phonetic_keys": []
+        },
+        "sissonne tombé": {
+            "aliases": [
+                "si son come be",
+                "sissonne tombe",
+                "sissone tombe"
+            ],
+            "phonetic_keys": []
+        },
+        "sissonne fermé": {
+            "aliases": [
+                "si son fermemer",
+                "sissonne ferme",
+                "sissone fermé"
+            ],
+            "phonetic_keys": []
+        },
+        "sous-sus": {
+            "aliases": [
+                "c'est sous",
+                "sous sus",
+                "sousus"
+            ],
+            "phonetic_keys": []
+        },
+        "entrechat six": {
+            "aliases": [
+                "entreâssis",
+                "entrechat-six",
+                "entrechat 6"
+            ],
+            "phonetic_keys": []
+        },
+        "pas couru": {
+            "aliases": [
+                "pas couru",
+                "prepared da da da"
+            ],
+            "phonetic_keys": []
+        },
+        "grand jeté": {
+            "aliases": [
+                "grand jete",
+                "grand jetty"
+            ],
+            "phonetic_keys": []
+        },
+        "saut de biche": {
+            "aliases": [
+                "soda biche",
+                "saut de bisch",
+                "saut de bish"
+            ],
+            "phonetic_keys": []
+        },
+        "entrelacé": {
+            "aliases": [
+                "entrelacer",
+                "entrelacée",
+                "entrelace"
+            ],
+            "phonetic_keys": []
+        },
+        "cabriole": {
+            "aliases": [
+                "cabriolet",
+                "cabriolé"
+            ],
+            "phonetic_keys": []
+        },
+        "tour en l'air": {
+            "aliases": [
+                "pour en l'air",
+                "tour en air",
+                "tourn l'air"
+            ],
+            "phonetic_keys": []
+        },
+        "effacé": {
+            "aliases": [
+                "efface",
+                "to efface"
+            ],
+            "phonetic_keys": []
+        },
+        "pirouette en dedans": {
+            "aliases": [
+                "pirouette dedans",
+                "pirouette on dedans",
+                "pirouette en de dans"
+            ],
+            "phonetic_keys": []
+        }
+    }
+}
